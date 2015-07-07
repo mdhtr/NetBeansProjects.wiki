@@ -2,27 +2,20 @@ Welcome to the NetBeansProjects wiki!
 
 # JavaHW_01
 
-The exercise: 
+##The exercise: 
 
 Create the following classes with a common ancestor:
 
 MyTriangle
 
--v1: MyPoint
-
--v2: MyPoint
-
--v3: MyPoint
-
-+MyTriangle(x1: int, y1: int, x2: int, y2: int, x3: int, y3: int)
-
-+MyTriangle(v1: MyPoint, v2: MyPoint, v3: MyPoint)
-
-+toString(): String
-
-+getArea(): double
-
-+getPerimeter(): double
+* -v1: MyPoint
+* -v2: MyPoint
+* -v3: MyPoint
+* +MyTriangle(x1: int, y1: int, x2: int, y2: int, x3: int, y3: int)
+* +MyTriangle(v1: MyPoint, v2: MyPoint, v3: MyPoint)
+* +toString(): String
+* +getArea(): double
+* +getPerimeter(): double
 
 MyCircle
 
