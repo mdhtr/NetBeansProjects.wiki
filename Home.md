@@ -47,7 +47,7 @@ When executed,
 
 Then return the result to the command line: 
 
-    20
+    Result: 20
 
 # JavaHW_03
 
