@@ -19,27 +19,19 @@ MyTriangle
 
 MyCircle
 
--center: MyPoint
-
--radius: int
-
-+MyCircle(x: int, y: int, radius: int)
-
-+MyCircle(center: MyPoint, radius: int)
-
-+getCenter(): MyPoint
-
-+setCenter(center: MyPoint): void
-
-+toString(): String
-
-+getArea(): double
-
-+getPerimeter(): double
+* -center: MyPoint
+* -radius: int
+* +MyCircle(x: int, y: int, radius: int)
+* +MyCircle(center: MyPoint, radius: int)
+* +getCenter(): MyPoint
+* +setCenter(center: MyPoint): void
+* +toString(): String
+* +getArea(): double
+* +getPerimeter(): double
 
 # JavaHW_02
 
-The exercise: 
+## The exercise: 
 
 Create the following program:
 
@@ -47,30 +39,30 @@ Acceptance Specification
 
 This program should 
 
-Given a simple mathematical expression from the command line
+Given a simple mathematical expression from the command line: 
 
-   >> java SimpleExpression 12 + 8
+    java SimpleExpression 12 + 8
 
 When executed, 
 
-Then return the result to the command line
+Then return the result to the command line: 
 
-   20
+    20
 
 # JavaHW_03
 
-Exercise One:
+## Exercise One:
 
-  Preparations:
+### Preparations:
 
-    Reproduce the code from the slides of the Kata that was presented to the class.
+Reproduce the code from the slides of the Kata that was presented to the class.
 
-    The Kata was an ideal solution to the JavaHW_02 exercise.
+The Kata was an ideal solution to the JavaHW_02 exercise.
 
-  The exercise:
+### The exercise:
 
-    Scale the SimpleExpressionEvaluator to read from and write to a file.
+Scale the SimpleExpressionEvaluator to read from and write to a file.
 
-Exercise Two:
+## Exercise Two:
 
-  Do the BowlingGameKata
+Do the BowlingGameKata
