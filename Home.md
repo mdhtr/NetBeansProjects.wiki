@@ -57,7 +57,7 @@ Then return the result to the command line:
 
 Reproduce the code from the slides of the Kata that was presented to the class.
 
-The Kata was an ideal solution to the JavaHW_02 exercise.
+The Kata was an ideal solution to the JavaHW_02 exercise, until the V2 version with Factory and Builder Patterns in use.
 
 ### The exercise:
 
