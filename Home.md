@@ -1,5 +1,9 @@
 Welcome to the NetBeansProjects wiki!
 
+# LeetCode
+
+Some solved problems from leetcode.com
+
 # JavaHW_01
 
 ##The exercise: 
